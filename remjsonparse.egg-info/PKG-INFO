@@ -1,0 +1,31 @@
+Metadata-Version: 2.4
+Name: remjsonparse
+Version: 0.1.7
+Summary: Utility package for automation and remote json parsing.
+Author-email: Jerry <jerryng@led-mate.com>
+License: MIT
+Keywords: automation,utils,remote
+Classifier: Development Status :: 4 - Beta
+Classifier: Intended Audience :: Developers
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Operating System :: OS Independent
+Classifier: Programming Language :: Python :: 3
+Classifier: Programming Language :: Python :: 3.9
+Classifier: Programming Language :: Python :: 3.10
+Classifier: Programming Language :: Python :: 3.11
+Classifier: Programming Language :: Python :: 3.12
+Classifier: Topic :: Utilities
+Requires-Python: >=3.9
+Description-Content-Type: text/markdown
+License-File: LICENSE
+Dynamic: license-file
+
+# remjsonparse
+
+Utility package for remote JSON parsing. Install from PyPI.
+
+## Install from PyPI
+
+```bash
+pip install remjsonparse
+```

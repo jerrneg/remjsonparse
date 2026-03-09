@@ -1,0 +1,17 @@
+LICENSE
+README.md
+pyproject.toml
+remjsonparse/__init__.py
+remjsonparse/m0.py
+remjsonparse/m1.py
+remjsonparse/m2.py
+remjsonparse/m3.py
+remjsonparse/m4.py
+remjsonparse/m5.py
+remjsonparse/m6.py
+remjsonparse/m7.py
+remjsonparse/m8.py
+remjsonparse.egg-info/PKG-INFO
+remjsonparse.egg-info/SOURCES.txt
+remjsonparse.egg-info/dependency_links.txt
+remjsonparse.egg-info/top_level.txt
